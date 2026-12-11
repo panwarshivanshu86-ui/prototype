@@ -1,0 +1,23 @@
+feature,gain,reason
+rmean_28,23563342.096687317,Recent 28-day average
+rmean_7,5619245.53314209,Recent 7-day average
+rstd_28,5275242.404695511,Recent ups and downs
+item_id,1008210.9062309265,This product's usual level
+lag_7,264185.9237546921,Sales same day last week
+wday,235088.79110336304,Day of week
+price_change_wk,218824.9954109192,Price change vs last week
+lag_14,69711.01079273224,Sales 2 weeks ago
+lag_28,66042.00118255615,Sales 4 weeks ago
+store_id,39034.55178833008,This store
+is_discount,36083.27935409546,Discount running
+price_ratio,34818.73059082031,Price vs usual price
+is_weekend,25744.89528656006,Weekend
+wday_sin,15275.482053756714,Day of week (cycle)
+month,12897.305822372437,Month
+sell_price,12117.932879447937,Price
+day_of_month,12032.624152183533,Day of month
+event_type_code,5195.0602741241455,Event type
+has_event,5103.784969329834,Holiday or event
+dept_id,3218.3430976867676,Department
+wday_cos,1495.6254959106445,Day of week (cycle)
+snap,1283.722900390625,Benefit-payment day (SNAP)

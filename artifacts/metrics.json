@@ -1,0 +1,38 @@
+{
+  "metrics": {
+    "wmape_model_p50": 0.6085354089736938,
+    "wmape_seasonal_naive": 0.7894929051399231,
+    "wmape_avg_28": 0.6660585403442383,
+    "coverage_p10_p90": 0.8717504225072075,
+    "n_series": 5748,
+    "test_start": "2016-04-25",
+    "test_end": "2016-05-22"
+  },
+  "config": {
+    "data_dir": "/tmp/m5raw",
+    "out_dir": "/tmp/realfull",
+    "category": "FOODS",
+    "stores": [
+      "CA_1",
+      "CA_2",
+      "CA_3",
+      "CA_4"
+    ],
+    "max_items": null,
+    "history_days": 800,
+    "test_days": 28,
+    "quantiles": [
+      0.1,
+      0.5,
+      0.8,
+      0.9,
+      0.95
+    ],
+    "n_estimators": 400,
+    "learning_rate": 0.05,
+    "num_leaves": 63,
+    "margin_pct": 0.25,
+    "holding_pct_per_day": 0.01,
+    "seed": 42
+  }
+}
